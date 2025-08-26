@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Student Result Calculator</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h2>Student Result Calculator</h2>
+
+    
+
+    <label>Student Name:</label>
+
+    <input type="text" id="name" placeholder="Enter student name">
+
+    <label>Subject 1 Marks:</label>
+
+    <input type="number" id="sub1" min="0" max="100" placeholder="0 - 100">
+
+    <label>Subject 2 Marks:</label>
+
+    <input type="number" id="sub2" min="0" max="100" placeholder="0 - 100">
+
+    <label>Subject 3 Marks:</label>
+
+    <input type="number" id="sub3" min="0" max="100" placeholder="0 - 100">
+
+    <button onclick="calculateResult()">Calculate Result</button>
+
+    <div class="result" id="resultBox">
+
+      <p id="studentName"></p>
+
+      <p id="totalMarks"></p>
+
+      <p id="averageMarks"></p>
+
+      <p id="grade"></p>
+
+    </div>
+
+  </div>
+
+  
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
